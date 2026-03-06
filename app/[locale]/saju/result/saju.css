@@ -1,0 +1,67 @@
+.saju-container .glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(74, 58, 237, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.saju-container .glass-card:hover {
+    transform: translateY(-4px);
+}
+
+.saju-container .saju-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0.5rem;
+    text-align: center;
+}
+
+.saju-container .saju-table th {
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #666666;
+}
+
+.saju-container .saju-table td {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.saju-container .hanja {
+    font-size: 2.5rem;
+    font-weight: 900;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.saju-container .ten-god {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #666666;
+}
+
+.saju-container .wood {
+    color: #16a34a !important;
+}
+
+.saju-container .fire {
+    color: #ea580c !important;
+}
+
+.saju-container .earth {
+    color: #d97706 !important;
+}
+
+.saju-container .metal {
+    color: #475569 !important;
+}
+
+.saju-container .water {
+    color: #2563eb !important;
+}
